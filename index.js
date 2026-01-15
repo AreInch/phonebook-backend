@@ -1,5 +1,5 @@
-require('dotenv').config();
-const express = require('express');
+require('dotenv').config()
+const express = require('express')
 const morgan = require('morgan');
 const Person = require('./models/person');
 const cors = require("cors")
